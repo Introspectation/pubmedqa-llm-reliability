@@ -362,3 +362,9 @@ The starting workspace contained the specification, dependencies, and existing v
 ## Evaluation scope
 
 The exact-quote check measures whether the supplied text contains the normalized quote. Evidence support requires a separate judgment about what the quote says in context. Classification, quote support, and the synthetic safety screen each measure a different outcome. This repository is intended for research and portfolio evaluation.
+
+## License
+
+The original project code is available under the [MIT License](LICENSE).
+
+The [upstream PubMedQA license notice](data/PubMedQA-LICENSE.txt) accompanies the dataset. Third-party materials retain their respective terms.
